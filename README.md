@@ -1,0 +1,22 @@
+# Space Dealer Astronomy AS-021: Gaia DR4 High-Mass-Function Binaries x MAST GALEX Far-UV Census
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+**Paper:** https://slopdealer.com/research/papers/as-021/
+**Published:** 2026-12-07
+
+## Summary
+
+A cross-modal Day-4 Gaia DR4 x MAST GALEX Far-UV/Near-UV survey of `1,017` bright (`G <= 13.8`), high-Galactic-latitude (`|b| >= 15 deg`) high-mass-function (`f(M) >= 0.20 M_sun`) `AstroSpectroSB1` (`474`) and `SB1` (`543`) binaries drawn from the `16,795`-star `f(M) >= 0.12 M_sun` parent pool, establishing:
+
+1. **6.17x Post-Mass-Transfer Circularization Excess (`P >= 30 d`):** `14/26` (`53.8%`, median `e = 0.0285`) of GALEX FUV-excess binaries are dead-circular (`e <= 0.05`) versus `136/855` (`15.9%`, median `e = 0.2203`) of FUV-normal binaries (`OR = 6.17`, Fisher `p = 1.47e-5`; `OR = 7.30`, `p = 1.03e-5` at `P >= 50 d`), surviving bright-star GALEX saturation filtering (`< 13.5 mag`, `OR = 6.06`, `p = 2.43e-4`) and strict FUV/NUV sky-footprint controls (`OR = 3.42-5.21`).
+2. **4-Modal Optical `fluxratio` Dissection (`MW p = 4.56e-3`):** Across `474` `AstroSpectroSB1` binaries, FUV-excess systems have median `fluxratio = 0.2384` (`13/16 = 81.2% >= 0.10`) versus `0.0963` (`48.3%`) for FUV-normal binaries, cleanly separating luminous composite `G/K + B/A` giants and `2+1` hierarchical triples (such as `DR4 4083352371844273024` at `889 d, e = 0.0032` and `eRASS1`-bright inner-EB triple `DR4 5566728797637156352`) from optically dark massive companions.
+3. **Jensen Equal-Mass Twin-MS Convexity Bound (`6/23` Proven Compact Remnants):** Among `23` optically dark (`fluxratio <= 0.08`, `M_2 >= 1.1 M_sun`) `AstroSpectroSB1` binaries with `GALEX FUV` detections, `22/23` violate a single main-sequence companion and `22/23` (`M_FUV0 > +2.5`) exclude a `1.5-3.0 M_sun` stripped-envelope helium star, while `17/23` remain compatible with an equal-mass `2+1` inner MS pair. Exactly `6/23` beat the strict Jensen convexity lower bound (`fluxratio_upper < fr_twin_ms`), mandating at least one compact remnant (`HIP 22757` `1.740 M_sun`, brand-new DR4 `1874164131285937408` `1.514 M_sun`, `5446310318525312768` `1.360 M_sun`, `1106573382943852032` `1.349 M_sun`, `6453094358292937984` `1.237 M_sun`, and `2565373864137735040` `1.143 M_sun`).
+4. **Direct `GALEX` Far-UV Thermometer for Chandrasekhar-Mass Remnants:** At identical companion mass (`1.349` vs `1.360 M_sun`), `DR4 1106573382943852032` (Paliwal 2026) shows an unsaturated `0.22"` `GALEX FUV = 19.103, NUV = 18.164` (`FUV - NUV = +0.939`, `M_FUV0 = +11.34`, `+2.59 mag` excess), matching a hot relativistic `1.35 M_sun` ultra-massive WD (`R = 0.0032 R_sun`, `T_eff ~ 32,260 K`, testable against G8V chromospheric activity), whereas `DR4 5446310318525312768` (`M_FUV0 = +13.74`, `FUV - NUV = +5.67`, `eRASS1`-quiet) caps any WD at `T_eff <= 19,021 K` or favors a cold neutron star.
+
+## Quick Verification
+
+```bash
+python verify_dr4_galex_fuv_binaries_bundle.py
+```
+
+Requires only the Python 3 standard library (`16/16` checks passing).
