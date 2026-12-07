@@ -1,0 +1,26 @@
+{
+  "title": "Post-Mass-Transfer Circularization, Jensen 2+1 Main-Sequence Convexity Bounds, and a Direct GALEX Far-UV Thermometer for Optically Dark Massive Companions in Gaia DR4 (AS-021)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-021 (Slop Dealer Research Institute, Perth, WA, Australia). High-mass-function (f(M) >= 0.20 Msun) binaries with bright A, F, G, or K primaries in Gaia Data Release 4 sit at the crossroads of four major stellar-evolution channels: stripped-envelope helium stars, circularized post-mass-transfer composite giants, unresolved 2+1 main-sequence triples, and genuine compact remnants (massive white dwarfs, neutron stars, and lower-mass-gap black holes). Optical orbits alone struggle with two stubborn degeneracies: a faint inner twin pair of main-sequence dwarfs can masquerade as a single dark massive companion around an evolved star, and near the 1.4 Msun Chandrasekhar limit optical fluxratio ~ 0 cannot separate a young, hot ultra-massive white dwarf from a cold neutron star. Sweeping 1,017 high-f(M) Gaia DR4 AstroSpectroSB1 (474) and SB1 (543) binaries against the live MAST GALEX Far-UV (1539 A) and Near-UV (2316 A) catalog (809 NUV detections, 224 FUV detections, 31 FUV-excess systems) resolves both degeneracies and establishes four verified empirical results. 1. A 6.17x post-mass-transfer circularization excess beyond P = 30 d (surviving bright-star saturation & footprint controls): Beyond the P = 30 d single-star tidal circularization wall, GALEX FUV-excess high-f(M) binaries are dead-circular (e <= 0.05) in 14/26 (53.85%, median e = 0.0285) cases versus 136/855 (15.91%, median e = 0.2203) for FUV-normal binaries (OR = 6.17, exact Fisher p = 1.47 x 10^-5; strengthening to OR = 7.30, p = 1.03 x 10^-5 at P >= 50 d), including. Full interactive paper and figures: https://slopdealer.com/research/papers/as-021/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "ultraviolet astronomy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-021/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
