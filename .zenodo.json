@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 high-mass-function binaries with GALEX ultraviolet: circular orbits in ultraviolet-excess systems and candidate dark massive companions (AS-021)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-021 (Slop Dealer Research Institute, Perth, WA, Australia). High-mass-function (f(M) >= 0.20 Msun) binaries with bright A, F, G, or K primaries in Gaia Data Release 4 sit at the crossroads of four major stellar-evolution channels: stripped-envelope helium stars, circularized post-mass-transfer composite giants, unresolved 2+1 main-sequence triples, and genuine compact remnants (massive white dwarfs, neutron stars, and lower-mass-gap black holes). Optical orbits alone struggle with two stubborn degeneracies: a faint inner twin pair of main-sequence dwarfs can masquerade as a single dark massive companion around an evolved star, and near the 1.4 Msun Chandrasekhar limit optical fluxratio ~ 0 cannot separate a young, hot ultra-massive white dwarf from a cold neutron star. Sweeping 1,017 high-f(M) Gaia DR4 AstroSpectroSB1 (474) and SB1 (543) binaries against the live MAST GALEX Far-UV (1539 A) and Near-UV (2316 A) catalog (809 NUV detections, 224 FUV detections, 31 FUV-excess systems) resolves both degeneracies and establishes four verified empirical results. 1. A 6.17x post-mass-transfer circularization excess beyond P = 30 d (surviving bright-star saturation & footprint controls): Beyond the P = 30 d single-star tidal circularization wall, GALEX FUV-excess high-f(M) binaries are dead-circular (e <= 0.05) in 14/26 (53.85%, median e = 0.0285) cases versus 136/855 (15.91%, median e = 0.2203) for FUV-normal binaries (OR = 6.17, exact Fisher p = 1.47 x 10^-5; strengthening to OR = 7.30, p = 1.03 x 10^-5 at P >= 50 d), including. Full interactive paper and figures: https://slopdealer.com/research/papers/as-021/",
+  "description": "We matched 1,017 bright Gaia DR4 binaries with large mass functions to GALEX ultraviolet photometry. Systems with a far-ultraviolet excess are far more often on circular orbits beyond 30 days (14 of 26 against 136 of 855); most are giants, and comparing giants with giants the excess is about four times, consistent with the long-known circular orbits of giant plus white dwarf binaries after mass transfer. A luminosity bound singles out six optically dark companions of 1.1 to 1.7 solar masses as compact-remnant candidates, but it carries no mass or flux-ratio errors, two rest on negative flux ratios, Gaia's own table favours luminous companions for two, and two were published candidates before this study. The far-ultraviolet detection of the Paliwal (2026) candidate DR4 1106573382943852032 could come from a hot white dwarf or from its G8 dwarf's own magnetic activity. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-021/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -22,5 +22,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
