@@ -10,6 +10,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Summary
 
 A cross-modal Gaia DR4 x MAST GALEX Far-UV/Near-UV survey of `1,017` bright (`G <= 13.8`), high-Galactic-latitude (`|b| >= 15 deg`) high-mass-function (`f(M) >= 0.20 M_sun`) `AstroSpectroSB1` (`474`) and `SB1` (`543`) binaries drawn from the `16,795`-star `f(M) >= 0.12 M_sun` parent pool, establishing:
@@ -46,6 +48,17 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
 |---|---|---|---|---|---|
 | `1106573382943852032` | Jensen-Remnant DR4 852032 | Gaia DR3 1106573382943852032 | AAVSO VSX | ROT | 0.20 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 4 objects of this study are affected: for **4** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `1106573382943852032` | Jensen-Remnant DR4 852032 | Unchanged: Known Object (Independent Recovery) | First identified as a dark Chandrasekhar-mass companion candidate by Paliwal (2026); listed in AAVSO VSX as a rotational variable. The Gaia scatter is at the 89.7th percentile of 78 stars of the same magnitude (99th needed to call it variable), so the quoted variability is consistent with measurement noise. |
+| `2565373864137735040` | Jensen-Remnant DR4 735040 | Unchanged: Under Review (Failed Standard Check) | The orbit was first published in the Gaia DR3 non-single-star catalogue (Gaia Collaboration, Arenou et al. 2023), and Gaia's DR4 validation table gives a dark-companion probability of only 0.08. Gaia's probability that the companion is dark is 0.08, below 0.1, so the companion is probably a luminous star. |
+| `5446310318525312768` | Jensen-Remnant DR4 312768 | Unchanged: Known Object (Independent Recovery) | This star was already a Gaia DR3 compact companion candidate (Ganguly et al. 2023; spectroscopic follow-up sample of arXiv:2608.06453, with a 867 day orbit and a 1.39 solar mass companion). This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (main-sequence sample), which infers a companion of 1.07 (+0.50, -0.34) solar masses from the Gaia DR3 velocity scatter. |
+| `6453094358292937984` | Jensen-Remnant DR4 937984 | Unchanged: Under Review (Failed Standard Check) | A known spectroscopic binary candidate (Birko et al. 2019) with a 330 day orbit in Gaia DR3 (Gaia Collaboration, Arenou et al. 2023); Gaia's DR4 validation table gives a dark-companion probability of only 0.06. Gaia's probability that the companion is dark is 0.06, below 0.1, so the companion is probably a luminous star. |
 
 ## Acknowledgements
 
