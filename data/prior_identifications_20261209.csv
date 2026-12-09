@@ -1,0 +1,4 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+5446310318525312768,Jensen-Remnant DR4 312768,CD-35 6227,spectroscopic binary,5,0.23,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as Gaia DR3 astrometric binary flagged with probable compact companion (SIMBAD: CD-35 6227, 5 references). This row is an independent recovery, not a new discovery.",,
+4880141987191199232,HIP 22757,HD 31332,spectroscopic binary,19,0.04,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as HD 31332 (spectroscopic binary, 19 references).",HIP 22757,
+6453094358292937984,Jensen-Remnant DR4 937984,HD 200838,spectroscopic binary,11,1.77,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as HD 200838 (spectroscopic binary, 11 references).",,

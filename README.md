@@ -4,6 +4,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-021/
 **Published:** 2026-12-07
 
+> **Correction notice (9 December 2026).** 1 object is relabelled after a SIMBAD re-check; prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Summary
 
 A cross-modal Day-4 Gaia DR4 x MAST GALEX Far-UV/Near-UV survey of `1,017` bright (`G <= 13.8`), high-Galactic-latitude (`|b| >= 15 deg`) high-mass-function (`f(M) >= 0.20 M_sun`) `AstroSpectroSB1` (`474`) and `SB1` (`543`) binaries drawn from the `16,795`-star `f(M) >= 0.12 M_sun` parent pool, establishing:
@@ -20,3 +22,13 @@ python verify_dr4_galex_fuv_binaries_bundle.py
 ```
 
 Requires only the Python 3 standard library (`16/16` checks passing).
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 3 objects with a specific SIMBAD type or at least five references: **1** is already known in the literature as the same kind of object and is now listed as an independent recovery, not a discovery; **2** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5446310318525312768` | Jensen-Remnant DR4 312768 | CD-35 6227 | spectroscopic binary | 5 | **Known Object (Independent Recovery).** Already in the literature as Gaia DR3 astrometric binary flagged with probable compact companion (SIMBAD: CD-35 6227, 5 references). This row is an independent recovery, not a new discovery. |
+| `4880141987191199232` | HIP 22757 | HD 31332 | spectroscopic binary | 19 | Status unchanged. Named in the original text as HIP 22757. |
+| `6453094358292937984` | Jensen-Remnant DR4 937984 | HD 200838 | spectroscopic binary | 11 | Status unchanged. |
