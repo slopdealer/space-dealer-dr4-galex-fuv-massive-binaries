@@ -6,6 +6,8 @@
 
 > **Correction notice (9 December 2026).** 1 object is relabelled after a SIMBAD re-check; prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Summary
 
 A cross-modal Day-4 Gaia DR4 x MAST GALEX Far-UV/Near-UV survey of `1,017` bright (`G <= 13.8`), high-Galactic-latitude (`|b| >= 15 deg`) high-mass-function (`f(M) >= 0.20 M_sun`) `AstroSpectroSB1` (`474`) and `SB1` (`543`) binaries drawn from the `16,795`-star `f(M) >= 0.12 M_sun` parent pool, establishing:
@@ -32,3 +34,13 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `5446310318525312768` | Jensen-Remnant DR4 312768 | CD-35 6227 | spectroscopic binary | 5 | **Known Object (Independent Recovery).** Already in the literature as Gaia DR3 astrometric binary flagged with probable compact companion (SIMBAD: CD-35 6227, 5 references). This row is an independent recovery, not a new discovery. |
 | `4880141987191199232` | HIP 22757 | HD 31332 | spectroscopic binary | 19 | Status unchanged. Named in the original text as HIP 22757. |
 | `6453094358292937984` | Jensen-Remnant DR4 937984 | HD 200838 | spectroscopic binary | 11 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `1106573382943852032` | Jensen-Remnant DR4 852032 | Gaia DR3 1106573382943852032 | AAVSO VSX | ROT | 0.20 |
